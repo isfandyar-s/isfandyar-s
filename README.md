@@ -1,56 +1,48 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:22d3ee&height=170&section=header&text=Hi!%20I%27m%20Isfandyar&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Computer%20Engineering%20Student%20%7C%20Backend%2C%20Embedded%20%26%20CAD&descAlignY=58&descAlign=50" width="100%" />
+# Hi, I'm Isfandyar 👋
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=true&width=720&lines=Building+REST+APIs+with+Python%2C+DRF+%26+FastAPI;Programming+microcontrollers+in+C%2B%2B+%26+Arduino+IDE;Designing+3D+models+%26+enclosures+in+SolidWorks" alt="Typing SVG" />
-  </a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=640&lines=Computer+Engineering+Student;Backend+%7C+Python+%2C+DRF+%2C+FastAPI;Embedded+%7C+C%2B%2B+%26+Arduino+IDE;3D+CAD+%7C+SolidWorks" alt="Typing SVG" />
+
+<br/>
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Django REST](https://img.shields.io/badge/Django%20REST-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.django-rest-framework.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Arduino](https://img.shields.io/badge/Arduino%20IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)](https://www.arduino.cc/)
+[![SolidWorks](https://img.shields.io/badge/SolidWorks-FF0000?style=for-the-badge&logo=dassaultsystemes&logoColor=white)](https://www.solidworks.com/)
 
 </div>
 
-<br/>
+---
 
-### About Me
-* **Focus:** Computer Engineering student bridging **backend software**, **embedded electronics**, and **3D CAD**.
-* **Software & Backend:** Developing clean, scalable APIs and services using **Python**, **Django REST Framework (DRF)**, and **FastAPI**, alongside **C++**.
-* **Hardware & CAD:** Prototyping circuits and automation with **Arduino IDE** and modeling parts/assemblies in **SolidWorks**.
+### 👨‍💻 About Me
 
-<br/>
+I am a **Computer Engineering** student passionate about connecting software engineering with physical hardware and mechanical design.
 
-### Tech Stack & Tools
+* ⚙️ **Backend Development:** Building clean APIs and server logic with **Python**, **Django REST Framework (DRF)**, and **FastAPI**.
+* 🔌 **Electronics & Embedded:** Writing firmware and prototyping circuits in **C++** and **Arduino IDE**.
+* 📐 **3D Modeling & CAD:** Designing parts, enclosures, and assemblies in **SolidWorks**.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
 <div align="left">
   <img src="https://skillicons.dev/icons?i=python,django,fastapi,cpp,arduino,git,github,linux,vscode&perline=9" alt="Tech Stack Icons" />
 </div>
 
-* **3D & Mechanical Design:** SolidWorks *(CAD modeling & assemblies)*
-* **Embedded & Electronics:** Arduino IDE, C++, sensors & microcontroller prototyping
-
 <br/>
 
-### What I Build
-| Domain | Core Stack | Highlights |
+| Field | Technologies & Tools | Focus |
 | :--- | :--- | :--- |
-| **Backend & APIs** | Python, DRF, FastAPI | RESTful services, data models, automation & integrations |
-| **Embedded Systems** | C++, Arduino IDE | Hardware control, sensor reading & interactive prototypes |
-| **3D Design** | SolidWorks | Enclosures, brackets & mechanical parts |
+| **Backend & APIs** | Python, Django REST Framework, FastAPI | REST APIs, backend logic & integrations |
+| **Embedded Systems** | C++, Arduino IDE, electronics | Microcontrollers, sensors & prototypes |
+| **3D & Mechanical CAD** | SolidWorks | Parts, enclosures & 3D assemblies |
 
-<br/>
+---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0284c7,100:0f172a&height=105&section=footer&animation=twinkling" width="100%" />
-</div>
+### 📫 Connect
 
-<!--
-**isfandyar-s/isfandyar-s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **GitHub:** [@isfandyar-s](https://github.com/isfandyar-s)
